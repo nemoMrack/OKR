@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ОКР</title>
+</head>
+<body>
+    <h1>Валенко Д.С. Т-296 Вариант: 5</h1>
+    <h1>Результаты заданий смотрите консоль</h1>
+
+    <script>
+        // ===== Задание 1 =====
+        console.log("Задание 1:");
+        console.log("Правильный ответ: A) join()");
+
+
+        // ===== Задание 2 =====
+        console.log("Задание 2:");
+
+        let number = 5;
+        let factorial = 1;
+
+        for (let i = 1; i <= number; i++) {
+            factorial *= i;
+        }
+
+        console.log("Факториал числа 5 = ", factorial);
+
+
+        // ===== Задание 3 =====
+        console.log("Задание 3:");
+
+        function getAveragePrice(products) {
+            let total = 0;
+
+            for (let i = 0; i < products.length; i++) {
+                total += products[i].price;
+            }
+
+            return total / products.length;
+        }
+
+        const items = [
+            { product: 'Apple', price: 100 },
+            { product: 'Banana', price: 80 },
+            { product: 'Orange', price: 120 }
+        ];
+
+        console.log("Средняя цена товаров = ", getAveragePrice(items));
+
+
+        // ===== Задание 4 =====
+        console.log("Задание 4:");
+
+        let str = "Пример строки для подсчета гласных букв";
+        let vowels = "аеёиоуыэюяaeiou";
+        let result = {};
+
+        str = str.toLowerCase();
+
+        for (let i = 0; i < str.length; i++) {
+            let char = str[i];
+
+            if (vowels.includes(char)) {
+                if (result[char]) {
+                    result[char]++;
+                } else {
+                    result[char] = 1;
+                }
+            }
+        }
+
+        console.log("Строка:", str);
+        console.log("Гласные и их количество:", result);
+    </script>
+</body>
+</html>
